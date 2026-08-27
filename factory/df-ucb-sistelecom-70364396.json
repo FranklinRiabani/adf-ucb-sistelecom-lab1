@@ -1,0 +1,15 @@
+{
+	"name": "df-ucb-sistelecom-70364396",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "brazilsouth",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "42f2e33f-58f5-4adb-836a-270777ada73b",
+		"tenantId": "cc28633f-12b8-46cb-bc15-951dae239b4d"
+	}
+}
